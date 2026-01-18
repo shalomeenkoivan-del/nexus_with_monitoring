@@ -1,0 +1,32 @@
+{
+  "general": [
+    {
+      "user": "SYSTEM",
+      "user_id": "SYSTEM",
+      "message": "Zenith Ion entered the Shadows!",
+      "time": "16:26:18.751",
+      "system": true
+    },
+    {
+      "user": "Zenith Ion",
+      "user_id": "3D4A612F",
+      "message": "вауаввав",
+      "time": "16:28:21.381",
+      "system": false
+    },
+    {
+      "user": "Zenith Ion",
+      "user_id": "3D4A612F",
+      "message": "ррр",
+      "time": "16:38:50.473",
+      "system": false
+    },
+    {
+      "user": "Zenith Ion",
+      "user_id": "3D4A612F",
+      "message": "dfdfdf",
+      "time": "16:51:10.382",
+      "system": false
+    }
+  ]
+}

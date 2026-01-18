@@ -1,0 +1,11 @@
+groups:
+  - name: nexus_alerts
+    rules:
+      - alert: NexusDown
+        expr: up{job="nexus"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "NEXUS is down"
+          description: "NEXUS has been down for more than 1 minute."

@@ -1,0 +1,13 @@
+global:
+  scrape_interval: 15s
+
+rule_files:
+  - "alert.rules.yml"
+  
+scrape_configs:
+  - job_name: 'nexus'
+    static_configs:
+      - targets: ['192.168.0.160:8000']
+  - job_name: 'node'
+    static_configs:
+      - targets: ['node_exporter:9100']
